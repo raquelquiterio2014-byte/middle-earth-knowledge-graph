@@ -1,0 +1,34 @@
+
+[
+  {
+    "id": "TH",
+    "title": "The Hobbit",
+    "author": "J. R. R. Tolkien",
+    "publication_year": 1937,
+    "source_type": "literary_work"
+  },
+  {
+    "id": "LOTR_FOTR",
+    "title": "The Fellowship of the Ring",
+    "parent_work": "The Lord of the Rings",
+    "author": "J. R. R. Tolkien",
+    "publication_year": 1954,
+    "source_type": "literary_work"
+  },
+  {
+    "id": "LOTR_TTT",
+    "title": "The Two Towers",
+    "parent_work": "The Lord of the Rings",
+    "author": "J. R. R. Tolkien",
+    "publication_year": 1954,
+    "source_type": "literary_work"
+  },
+  {
+    "id": "LOTR_ROTK",
+    "title": "The Return of the King",
+    "parent_work": "The Lord of the Rings",
+    "author": "J. R. R. Tolkien",
+    "publication_year": 1955,
+    "source_type": "literary_work"
+  }
+]

@@ -1,0 +1,646 @@
+[
+  {
+    "id": "bilbo_baggins",
+    "name": "Bilbo Baggins",
+    "entity_type": "Character",
+    "race": "Hobbit",
+    "aliases": [
+      "Bilbo"
+    ],
+    "description": "Joins Thorin's expedition.",
+    "sources": [
+      "TH",
+      "LOTR_FOTR",
+      "LOTR_ROTK"
+    ]
+  },
+  {
+    "id": "frodo_baggins",
+    "name": "Frodo Baggins",
+    "entity_type": "Character",
+    "race": "Hobbit",
+    "aliases": [
+      "Frodo"
+    ],
+    "description": "Inherits the One Ring from Bilbo.",
+    "sources": [
+      "LOTR_FOTR",
+      "LOTR_TTT",
+      "LOTR_ROTK"
+    ]
+  },
+  {
+    "id": "samwise_gamgee",
+    "name": "Samwise Gamgee",
+    "entity_type": "Character",
+    "race": "Hobbit",
+    "aliases": [
+      "Sam"
+    ],
+    "description": "Accompanies Frodo on his quest.",
+    "sources": [
+      "LOTR_FOTR",
+      "LOTR_TTT",
+      "LOTR_ROTK"
+    ]
+  },
+  {
+    "id": "meriadoc_brandybuck",
+    "name": "Meriadoc Brandybuck",
+    "entity_type": "Character",
+    "race": "Hobbit",
+    "aliases": [
+      "Merry"
+    ],
+    "description": "Travels with the Fellowship.",
+    "sources": [
+      "LOTR_FOTR",
+      "LOTR_TTT",
+      "LOTR_ROTK"
+    ]
+  },
+  {
+    "id": "peregrin_took",
+    "name": "Peregrin Took",
+    "entity_type": "Character",
+    "race": "Hobbit",
+    "aliases": [
+      "Pippin"
+    ],
+    "description": "Travels with the Fellowship.",
+    "sources": [
+      "LOTR_FOTR",
+      "LOTR_TTT",
+      "LOTR_ROTK"
+    ]
+  },
+  {
+    "id": "gollum",
+    "name": "Gollum",
+    "entity_type": "Character",
+    "race": "Hobbit",
+    "aliases": [
+      "Sméagol"
+    ],
+    "description": "Former possessor of the One Ring.",
+    "sources": [
+      "TH",
+      "LOTR_FOTR",
+      "LOTR_TTT",
+      "LOTR_ROTK"
+    ]
+  },
+  {
+    "id": "gandalf",
+    "name": "Gandalf",
+    "entity_type": "Character",
+    "race": "Maia",
+    "aliases": [
+      "Gandalf the Grey",
+      "Gandalf the White",
+      "Mithrandir"
+    ],
+    "description": "A wizard who guides both quests.",
+    "sources": [
+      "TH",
+      "LOTR_FOTR",
+      "LOTR_TTT",
+      "LOTR_ROTK"
+    ]
+  },
+  {
+    "id": "saruman",
+    "name": "Saruman",
+    "entity_type": "Character",
+    "race": "Maia",
+    "aliases": [
+      "Saruman the White"
+    ],
+    "description": "A wizard who seeks power through the Ring.",
+    "sources": [
+      "LOTR_FOTR",
+      "LOTR_TTT",
+      "LOTR_ROTK"
+    ]
+  },
+  {
+    "id": "sauron",
+    "name": "Sauron",
+    "entity_type": "Character",
+    "race": "Maia",
+    "aliases": [
+      "The Dark Lord",
+      "The Necromancer"
+    ],
+    "description": "The maker of the One Ring.",
+    "sources": [
+      "LOTR_FOTR",
+      "LOTR_TTT",
+      "LOTR_ROTK"
+    ]
+  },
+  {
+    "id": "thorin_oakenshield",
+    "name": "Thorin Oakenshield",
+    "entity_type": "Character",
+    "race": "Dwarf",
+    "aliases": [
+      "Thorin"
+    ],
+    "description": "Leads the expedition to Erebor.",
+    "sources": [
+      "TH"
+    ]
+  },
+  {
+    "id": "dwalin",
+    "name": "Dwalin",
+    "entity_type": "Character",
+    "race": "Dwarf",
+    "aliases": [],
+    "description": "Member of Thorin's company.",
+    "sources": [
+      "TH"
+    ]
+  },
+  {
+    "id": "balin",
+    "name": "Balin",
+    "entity_type": "Character",
+    "race": "Dwarf",
+    "aliases": [],
+    "description": "Member of Thorin's company.",
+    "sources": [
+      "TH"
+    ]
+  },
+  {
+    "id": "kili",
+    "name": "Kíli",
+    "entity_type": "Character",
+    "race": "Dwarf",
+    "aliases": [],
+    "description": "Nephew of Thorin.",
+    "sources": [
+      "TH"
+    ]
+  },
+  {
+    "id": "fili",
+    "name": "Fíli",
+    "entity_type": "Character",
+    "race": "Dwarf",
+    "aliases": [],
+    "description": "Nephew of Thorin.",
+    "sources": [
+      "TH"
+    ]
+  },
+  {
+    "id": "dori",
+    "name": "Dori",
+    "entity_type": "Character",
+    "race": "Dwarf",
+    "aliases": [],
+    "description": "Member of Thorin's company.",
+    "sources": [
+      "TH"
+    ]
+  },
+  {
+    "id": "nori",
+    "name": "Nori",
+    "entity_type": "Character",
+    "race": "Dwarf",
+    "aliases": [],
+    "description": "Member of Thorin's company.",
+    "sources": [
+      "TH"
+    ]
+  },
+  {
+    "id": "ori",
+    "name": "Ori",
+    "entity_type": "Character",
+    "race": "Dwarf",
+    "aliases": [],
+    "description": "Member of Thorin's company.",
+    "sources": [
+      "TH"
+    ]
+  },
+  {
+    "id": "oin",
+    "name": "Óin",
+    "entity_type": "Character",
+    "race": "Dwarf",
+    "aliases": [],
+    "description": "Member of Thorin's company.",
+    "sources": [
+      "TH"
+    ]
+  },
+  {
+    "id": "gloin",
+    "name": "Glóin",
+    "entity_type": "Character",
+    "race": "Dwarf",
+    "aliases": [],
+    "description": "Member of Thorin's company and father of Gimli.",
+    "sources": [
+      "TH",
+      "LOTR_FOTR"
+    ]
+  },
+  {
+    "id": "bifur",
+    "name": "Bifur",
+    "entity_type": "Character",
+    "race": "Dwarf",
+    "aliases": [],
+    "description": "Member of Thorin's company.",
+    "sources": [
+      "TH"
+    ]
+  },
+  {
+    "id": "bofur",
+    "name": "Bofur",
+    "entity_type": "Character",
+    "race": "Dwarf",
+    "aliases": [],
+    "description": "Member of Thorin's company.",
+    "sources": [
+      "TH"
+    ]
+  },
+  {
+    "id": "bombur",
+    "name": "Bombur",
+    "entity_type": "Character",
+    "race": "Dwarf",
+    "aliases": [],
+    "description": "Member of Thorin's company.",
+    "sources": [
+      "TH"
+    ]
+  },
+  {
+    "id": "gimli",
+    "name": "Gimli",
+    "entity_type": "Character",
+    "race": "Dwarf",
+    "aliases": [],
+    "description": "Represents the Dwarves in the Fellowship.",
+    "sources": [
+      "LOTR_FOTR",
+      "LOTR_TTT",
+      "LOTR_ROTK"
+    ]
+  },
+  {
+    "id": "dain_ironfoot",
+    "name": "Dáin Ironfoot",
+    "entity_type": "Character",
+    "race": "Dwarf",
+    "aliases": [
+      "Dáin II"
+    ],
+    "description": "Leads Dwarves from the Iron Hills to Erebor.",
+    "sources": [
+      "TH"
+    ]
+  },
+  {
+    "id": "elrond",
+    "name": "Elrond",
+    "entity_type": "Character",
+    "race": "Half-elf",
+    "aliases": [],
+    "description": "Lord of Rivendell.",
+    "sources": [
+      "TH",
+      "LOTR_FOTR",
+      "LOTR_ROTK"
+    ]
+  },
+  {
+    "id": "legolas",
+    "name": "Legolas",
+    "entity_type": "Character",
+    "race": "Elf",
+    "aliases": [],
+    "description": "Son of Thranduil and member of the Fellowship.",
+    "sources": [
+      "LOTR_FOTR",
+      "LOTR_TTT",
+      "LOTR_ROTK"
+    ]
+  },
+  {
+    "id": "thranduil",
+    "name": "Thranduil",
+    "entity_type": "Character",
+    "race": "Elf",
+    "aliases": [
+      "Elvenking"
+    ],
+    "description": "Rules the Woodland Realm.",
+    "sources": [
+      "TH",
+      "LOTR_FOTR"
+    ]
+  },
+  {
+    "id": "galadriel",
+    "name": "Galadriel",
+    "entity_type": "Character",
+    "race": "Elf",
+    "aliases": [],
+    "description": "Lady of Lothlórien.",
+    "sources": [
+      "LOTR_FOTR",
+      "LOTR_ROTK"
+    ]
+  },
+  {
+    "id": "celeborn",
+    "name": "Celeborn",
+    "entity_type": "Character",
+    "race": "Elf",
+    "aliases": [],
+    "description": "Lord of Lothlórien.",
+    "sources": [
+      "LOTR_FOTR",
+      "LOTR_ROTK"
+    ]
+  },
+  {
+    "id": "arwen",
+    "name": "Arwen",
+    "entity_type": "Character",
+    "race": "Half-elf",
+    "aliases": [
+      "Undómiel"
+    ],
+    "description": "Daughter of Elrond.",
+    "sources": [
+      "LOTR_FOTR",
+      "LOTR_ROTK"
+    ]
+  },
+  {
+    "id": "glorfindel",
+    "name": "Glorfindel",
+    "entity_type": "Character",
+    "race": "Elf",
+    "aliases": [],
+    "description": "Helps Frodo reach Rivendell.",
+    "sources": [
+      "LOTR_FOTR"
+    ]
+  },
+  {
+    "id": "aragorn",
+    "name": "Aragorn",
+    "entity_type": "Character",
+    "race": "Man",
+    "aliases": [
+      "Strider",
+      "Elessar"
+    ],
+    "description": "Heir of Isildur and member of the Fellowship.",
+    "sources": [
+      "LOTR_FOTR",
+      "LOTR_TTT",
+      "LOTR_ROTK"
+    ]
+  },
+  {
+    "id": "boromir",
+    "name": "Boromir",
+    "entity_type": "Character",
+    "race": "Man",
+    "aliases": [],
+    "description": "Son of Denethor and member of the Fellowship.",
+    "sources": [
+      "LOTR_FOTR",
+      "LOTR_TTT"
+    ]
+  },
+  {
+    "id": "faramir",
+    "name": "Faramir",
+    "entity_type": "Character",
+    "race": "Man",
+    "aliases": [],
+    "description": "Brother of Boromir and captain of Gondor.",
+    "sources": [
+      "LOTR_TTT",
+      "LOTR_ROTK"
+    ]
+  },
+  {
+    "id": "denethor",
+    "name": "Denethor II",
+    "entity_type": "Character",
+    "race": "Man",
+    "aliases": [
+      "Denethor"
+    ],
+    "description": "Steward of Gondor.",
+    "sources": [
+      "LOTR_ROTK"
+    ]
+  },
+  {
+    "id": "theoden",
+    "name": "Théoden",
+    "entity_type": "Character",
+    "race": "Man",
+    "aliases": [],
+    "description": "King of Rohan.",
+    "sources": [
+      "LOTR_TTT",
+      "LOTR_ROTK"
+    ]
+  },
+  {
+    "id": "eomer",
+    "name": "Éomer",
+    "entity_type": "Character",
+    "race": "Man",
+    "aliases": [],
+    "description": "Nephew of Théoden.",
+    "sources": [
+      "LOTR_TTT",
+      "LOTR_ROTK"
+    ]
+  },
+  {
+    "id": "eowyn",
+    "name": "Éowyn",
+    "entity_type": "Character",
+    "race": "Man",
+    "aliases": [
+      "Dernhelm"
+    ],
+    "description": "Niece of Théoden.",
+    "sources": [
+      "LOTR_TTT",
+      "LOTR_ROTK"
+    ]
+  },
+  {
+    "id": "grima",
+    "name": "Gríma Wormtongue",
+    "entity_type": "Character",
+    "race": "Man",
+    "aliases": [
+      "Wormtongue"
+    ],
+    "description": "Adviser to Théoden who serves Saruman.",
+    "sources": [
+      "LOTR_TTT",
+      "LOTR_ROTK"
+    ]
+  },
+  {
+    "id": "bard",
+    "name": "Bard the Bowman",
+    "entity_type": "Character",
+    "race": "Man",
+    "aliases": [
+      "Bard"
+    ],
+    "description": "Defender of Lake-town against Smaug.",
+    "sources": [
+      "TH"
+    ]
+  },
+  {
+    "id": "beorn",
+    "name": "Beorn",
+    "entity_type": "Character",
+    "race": "Man",
+    "aliases": [],
+    "description": "A skin-changer who shelters Thorin's company.",
+    "sources": [
+      "TH"
+    ]
+  },
+  {
+    "id": "smaug",
+    "name": "Smaug",
+    "entity_type": "Character",
+    "race": "Dragon",
+    "aliases": [],
+    "description": "Occupies Erebor and its treasure.",
+    "sources": [
+      "TH"
+    ]
+  },
+  {
+    "id": "treebeard",
+    "name": "Treebeard",
+    "entity_type": "Character",
+    "race": "Ent",
+    "aliases": [
+      "Fangorn"
+    ],
+    "description": "An Ent who encounters Merry and Pippin.",
+    "sources": [
+      "LOTR_TTT",
+      "LOTR_ROTK"
+    ]
+  },
+  {
+    "id": "shelob",
+    "name": "Shelob",
+    "entity_type": "Character",
+    "race": "Great Spider",
+    "aliases": [],
+    "description": "Dwells near Cirith Ungol.",
+    "sources": [
+      "LOTR_TTT",
+      "LOTR_ROTK"
+    ]
+  },
+  {
+    "id": "witch_king",
+    "name": "Witch-king of Angmar",
+    "entity_type": "Character",
+    "race": "Nazgûl",
+    "aliases": [
+      "Lord of the Nazgûl"
+    ],
+    "description": "Leader of the Ringwraiths.",
+    "sources": [
+      "LOTR_FOTR",
+      "LOTR_ROTK"
+    ]
+  },
+  {
+    "id": "tom_bombadil",
+    "name": "Tom Bombadil",
+    "entity_type": "Character",
+    "race": "Unknown",
+    "aliases": [
+      "Tom"
+    ],
+    "description": "Rescues hobbits in the Old Forest and Barrow-downs.",
+    "sources": [
+      "LOTR_FOTR"
+    ]
+  },
+  {
+    "id": "goldberry",
+    "name": "Goldberry",
+    "entity_type": "Character",
+    "race": "Unknown",
+    "aliases": [
+      "River-daughter"
+    ],
+    "description": "Lives with Tom Bombadil.",
+    "sources": [
+      "LOTR_FOTR"
+    ]
+  },
+  {
+    "id": "barliman_butterbur",
+    "name": "Barliman Butterbur",
+    "entity_type": "Character",
+    "race": "Man",
+    "aliases": [],
+    "description": "Innkeeper at the Prancing Pony.",
+    "sources": [
+      "LOTR_FOTR",
+      "LOTR_ROTK"
+    ]
+  },
+  {
+    "id": "radagast",
+    "name": "Radagast",
+    "entity_type": "Character",
+    "race": "Maia",
+    "aliases": [
+      "Radagast the Brown"
+    ],
+    "description": "A wizard associated with birds and beasts.",
+    "sources": [
+      "TH",
+      "LOTR_FOTR"
+    ]
+  },
+  {
+    "id": "gothmog",
+    "name": "Gothmog",
+    "entity_type": "Character",
+    "race": "Unknown",
+    "aliases": [],
+    "description": "Lieutenant of Morgul who commands forces during the battle of the Pelennor Fields.",
+    "sources": [
+      "LOTR_ROTK"
+    ]
+  }
+]

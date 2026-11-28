@@ -1,0 +1,360 @@
+[
+  {
+    "id": "the_shire",
+    "name": "The Shire",
+    "entity_type": "Location",
+    "location_type": "Region",
+    "region": "Eriador",
+    "aliases": [],
+    "description": "A rural homeland of the hobbits.",
+    "sources": [
+      "LOTR_FOTR",
+      "LOTR_ROTK"
+    ]
+  },
+  {
+    "id": "hobbiton",
+    "name": "Hobbiton",
+    "entity_type": "Location",
+    "location_type": "Village",
+    "region": "The Shire",
+    "aliases": [],
+    "description": "A hobbit village near the Hill.",
+    "sources": [
+      "TH",
+      "LOTR_FOTR",
+      "LOTR_ROTK"
+    ]
+  },
+  {
+    "id": "bag_end",
+    "name": "Bag End",
+    "entity_type": "Location",
+    "location_type": "Residence",
+    "region": "Hobbiton",
+    "aliases": [],
+    "description": "The hobbit dwelling associated with Bilbo and Frodo Baggins.",
+    "sources": [
+      "TH",
+      "LOTR_FOTR",
+      "LOTR_ROTK"
+    ]
+  },
+  {
+    "id": "bree",
+    "name": "Bree",
+    "entity_type": "Location",
+    "location_type": "Village",
+    "region": "Eriador",
+    "aliases": [],
+    "description": "A settlement inhabited by Men and hobbits.",
+    "sources": [
+      "LOTR_FOTR",
+      "LOTR_ROTK"
+    ]
+  },
+  {
+    "id": "rivendell",
+    "name": "Rivendell",
+    "entity_type": "Location",
+    "location_type": "Settlement",
+    "region": "Eriador",
+    "aliases": [
+      "Imladris",
+      "Last Homely House"
+    ],
+    "description": "A sheltered valley where Elrond dwells.",
+    "sources": [
+      "TH",
+      "LOTR_FOTR",
+      "LOTR_ROTK"
+    ]
+  },
+  {
+    "id": "misty_mountains",
+    "name": "Misty Mountains",
+    "entity_type": "Location",
+    "location_type": "Mountain range",
+    "region": "Middle-earth",
+    "aliases": [
+      "Hithaeglir"
+    ],
+    "description": "A mountain chain crossed or approached during both quests.",
+    "sources": [
+      "TH",
+      "LOTR_FOTR"
+    ]
+  },
+  {
+    "id": "goblin_town",
+    "name": "Goblin-town",
+    "entity_type": "Location",
+    "location_type": "Underground settlement",
+    "region": "Misty Mountains",
+    "aliases": [],
+    "description": "A network of underground passages occupied by goblins.",
+    "sources": [
+      "TH"
+    ]
+  },
+  {
+    "id": "mirkwood",
+    "name": "Mirkwood",
+    "entity_type": "Location",
+    "location_type": "Forest",
+    "region": "Rhovanion",
+    "aliases": [
+      "Greenwood the Great"
+    ],
+    "description": "A vast forest traversed by Thorin and his companions.",
+    "sources": [
+      "TH",
+      "LOTR_FOTR"
+    ]
+  },
+  {
+    "id": "woodland_realm",
+    "name": "Woodland Realm",
+    "entity_type": "Location",
+    "location_type": "Kingdom",
+    "region": "Mirkwood",
+    "aliases": [],
+    "description": "The realm of the Elvenking in northern Mirkwood.",
+    "sources": [
+      "TH",
+      "LOTR_FOTR"
+    ]
+  },
+  {
+    "id": "lake_town",
+    "name": "Lake-town",
+    "entity_type": "Location",
+    "location_type": "Town",
+    "region": "Long Lake",
+    "aliases": [
+      "Esgaroth"
+    ],
+    "description": "A settlement built over the waters of the Long Lake.",
+    "sources": [
+      "TH"
+    ]
+  },
+  {
+    "id": "dale",
+    "name": "Dale",
+    "entity_type": "Location",
+    "location_type": "City",
+    "region": "Rhovanion",
+    "aliases": [],
+    "description": "A city near the Lonely Mountain associated with Bard.",
+    "sources": [
+      "TH",
+      "LOTR_ROTK"
+    ]
+  },
+  {
+    "id": "erebor",
+    "name": "Erebor",
+    "entity_type": "Location",
+    "location_type": "Mountain",
+    "region": "Rhovanion",
+    "aliases": [
+      "Lonely Mountain"
+    ],
+    "description": "The mountain containing the ancestral halls sought by Thorin.",
+    "sources": [
+      "TH",
+      "LOTR_FOTR",
+      "LOTR_ROTK"
+    ]
+  },
+  {
+    "id": "moria",
+    "name": "Moria",
+    "entity_type": "Location",
+    "location_type": "Underground kingdom",
+    "region": "Misty Mountains",
+    "aliases": [
+      "Khazad-dûm",
+      "Dwarrowdelf"
+    ],
+    "description": "An ancient dwarven realm beneath the mountains.",
+    "sources": [
+      "LOTR_FOTR"
+    ]
+  },
+  {
+    "id": "lothlorien",
+    "name": "Lothlórien",
+    "entity_type": "Location",
+    "location_type": "Realm",
+    "region": "Rhovanion",
+    "aliases": [
+      "Lórien",
+      "Golden Wood"
+    ],
+    "description": "A woodland realm associated with Galadriel and Celeborn.",
+    "sources": [
+      "LOTR_FOTR",
+      "LOTR_ROTK"
+    ]
+  },
+  {
+    "id": "fangorn_forest",
+    "name": "Fangorn Forest",
+    "entity_type": "Location",
+    "location_type": "Forest",
+    "region": "Southern Misty Mountains",
+    "aliases": [
+      "Fangorn"
+    ],
+    "description": "An ancient forest inhabited by Ents.",
+    "sources": [
+      "LOTR_TTT"
+    ]
+  },
+  {
+    "id": "rohan",
+    "name": "Rohan",
+    "entity_type": "Location",
+    "location_type": "Kingdom",
+    "region": "Middle-earth",
+    "aliases": [
+      "Riddermark",
+      "The Mark"
+    ],
+    "description": "A kingdom renowned for its horse riders.",
+    "sources": [
+      "LOTR_TTT",
+      "LOTR_ROTK"
+    ]
+  },
+  {
+    "id": "edoras",
+    "name": "Edoras",
+    "entity_type": "Location",
+    "location_type": "City",
+    "region": "Rohan",
+    "aliases": [],
+    "description": "The royal seat of the kings of Rohan.",
+    "sources": [
+      "LOTR_TTT",
+      "LOTR_ROTK"
+    ]
+  },
+  {
+    "id": "helms_deep",
+    "name": "Helm's Deep",
+    "entity_type": "Location",
+    "location_type": "Valley and fortress complex",
+    "region": "Rohan",
+    "aliases": [],
+    "description": "A defensive valley containing the Hornburg and its fortifications.",
+    "sources": [
+      "LOTR_TTT"
+    ]
+  },
+  {
+    "id": "isengard",
+    "name": "Isengard",
+    "entity_type": "Location",
+    "location_type": "Fortress",
+    "region": "Nan Curunír",
+    "aliases": [
+      "Angrenost"
+    ],
+    "description": "A fortified enclosure containing the tower of Orthanc.",
+    "sources": [
+      "LOTR_TTT",
+      "LOTR_ROTK"
+    ]
+  },
+  {
+    "id": "gondor",
+    "name": "Gondor",
+    "entity_type": "Location",
+    "location_type": "Kingdom",
+    "region": "Southern Middle-earth",
+    "aliases": [],
+    "description": "A southern kingdom of Men opposed to Mordor.",
+    "sources": [
+      "LOTR_FOTR",
+      "LOTR_TTT",
+      "LOTR_ROTK"
+    ]
+  },
+  {
+    "id": "minas_tirith",
+    "name": "Minas Tirith",
+    "entity_type": "Location",
+    "location_type": "City",
+    "region": "Gondor",
+    "aliases": [
+      "Minas Anor",
+      "White City"
+    ],
+    "description": "The fortified capital of Gondor during the War of the Ring.",
+    "sources": [
+      "LOTR_ROTK"
+    ]
+  },
+  {
+    "id": "osgiliath",
+    "name": "Osgiliath",
+    "entity_type": "Location",
+    "location_type": "City",
+    "region": "Gondor",
+    "aliases": [],
+    "description": "The former capital of Gondor on the Anduin.",
+    "sources": [
+      "LOTR_ROTK"
+    ]
+  },
+  {
+    "id": "mordor",
+    "name": "Mordor",
+    "entity_type": "Location",
+    "location_type": "Region",
+    "region": "Eastern Middle-earth",
+    "aliases": [
+      "Black Land"
+    ],
+    "description": "The land dominated by Sauron during the War of the Ring.",
+    "sources": [
+      "LOTR_FOTR",
+      "LOTR_TTT",
+      "LOTR_ROTK"
+    ]
+  },
+  {
+    "id": "mount_doom",
+    "name": "Mount Doom",
+    "entity_type": "Location",
+    "location_type": "Volcano",
+    "region": "Mordor",
+    "aliases": [
+      "Orodruin",
+      "Amon Amarth"
+    ],
+    "description": "The volcano where the One Ring was forged.",
+    "sources": [
+      "LOTR_FOTR",
+      "LOTR_ROTK"
+    ]
+  },
+  {
+    "id": "barad_dur",
+    "name": "Barad-dûr",
+    "entity_type": "Location",
+    "location_type": "Fortress",
+    "region": "Mordor",
+    "aliases": [
+      "Dark Tower"
+    ],
+    "description": "The principal stronghold of Sauron in Mordor.",
+    "sources": [
+      "LOTR_FOTR",
+      "LOTR_ROTK"
+    ]
+  }
+]

@@ -1,0 +1,2015 @@
+[
+  {
+    "id": "rel_001",
+    "source": "bilbo_baggins",
+    "target": "thorin_oakenshield",
+    "relationship_type": "TRAVELLED_WITH",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "An Unexpected Party",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_002",
+    "source": "thorin_oakenshield",
+    "target": "rivendell",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "A Short Rest",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_003",
+    "source": "thorin_oakenshield",
+    "target": "goblin_town",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "Over Hill and Under Hill",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_004",
+    "source": "thorin_oakenshield",
+    "target": "mirkwood",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "Flies and Spiders",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_005",
+    "source": "thorin_oakenshield",
+    "target": "lake_town",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "A Warm Welcome",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_006",
+    "source": "thorin_oakenshield",
+    "target": "erebor",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "On the Doorstep",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_007",
+    "source": "bilbo_baggins",
+    "target": "dwalin",
+    "relationship_type": "TRAVELLED_WITH",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "An Unexpected Party",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_008",
+    "source": "dwalin",
+    "target": "rivendell",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "A Short Rest",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_009",
+    "source": "dwalin",
+    "target": "goblin_town",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "Over Hill and Under Hill",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_010",
+    "source": "dwalin",
+    "target": "mirkwood",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "Flies and Spiders",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_011",
+    "source": "dwalin",
+    "target": "lake_town",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "A Warm Welcome",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_012",
+    "source": "dwalin",
+    "target": "erebor",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "On the Doorstep",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_013",
+    "source": "dwalin",
+    "target": "thorin_oakenshield",
+    "relationship_type": "ALLY_OF",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "An Unexpected Party",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_014",
+    "source": "bilbo_baggins",
+    "target": "balin",
+    "relationship_type": "TRAVELLED_WITH",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "An Unexpected Party",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_015",
+    "source": "balin",
+    "target": "rivendell",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "A Short Rest",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_016",
+    "source": "balin",
+    "target": "goblin_town",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "Over Hill and Under Hill",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_017",
+    "source": "balin",
+    "target": "mirkwood",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "Flies and Spiders",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_018",
+    "source": "balin",
+    "target": "lake_town",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "A Warm Welcome",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_019",
+    "source": "balin",
+    "target": "erebor",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "On the Doorstep",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_020",
+    "source": "balin",
+    "target": "thorin_oakenshield",
+    "relationship_type": "ALLY_OF",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "An Unexpected Party",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_021",
+    "source": "bilbo_baggins",
+    "target": "kili",
+    "relationship_type": "TRAVELLED_WITH",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "An Unexpected Party",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_022",
+    "source": "kili",
+    "target": "rivendell",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "A Short Rest",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_023",
+    "source": "kili",
+    "target": "goblin_town",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "Over Hill and Under Hill",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_024",
+    "source": "kili",
+    "target": "mirkwood",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "Flies and Spiders",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_025",
+    "source": "kili",
+    "target": "lake_town",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "A Warm Welcome",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_026",
+    "source": "kili",
+    "target": "erebor",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "On the Doorstep",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_027",
+    "source": "kili",
+    "target": "thorin_oakenshield",
+    "relationship_type": "ALLY_OF",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "An Unexpected Party",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_028",
+    "source": "bilbo_baggins",
+    "target": "fili",
+    "relationship_type": "TRAVELLED_WITH",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "An Unexpected Party",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_029",
+    "source": "fili",
+    "target": "rivendell",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "A Short Rest",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_030",
+    "source": "fili",
+    "target": "goblin_town",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "Over Hill and Under Hill",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_031",
+    "source": "fili",
+    "target": "mirkwood",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "Flies and Spiders",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_032",
+    "source": "fili",
+    "target": "lake_town",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "A Warm Welcome",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_033",
+    "source": "fili",
+    "target": "erebor",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "On the Doorstep",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_034",
+    "source": "fili",
+    "target": "thorin_oakenshield",
+    "relationship_type": "ALLY_OF",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "An Unexpected Party",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_035",
+    "source": "bilbo_baggins",
+    "target": "dori",
+    "relationship_type": "TRAVELLED_WITH",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "An Unexpected Party",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_036",
+    "source": "dori",
+    "target": "rivendell",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "A Short Rest",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_037",
+    "source": "dori",
+    "target": "goblin_town",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "Over Hill and Under Hill",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_038",
+    "source": "dori",
+    "target": "mirkwood",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "Flies and Spiders",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_039",
+    "source": "dori",
+    "target": "lake_town",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "A Warm Welcome",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_040",
+    "source": "dori",
+    "target": "erebor",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "On the Doorstep",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_041",
+    "source": "dori",
+    "target": "thorin_oakenshield",
+    "relationship_type": "ALLY_OF",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "An Unexpected Party",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_042",
+    "source": "bilbo_baggins",
+    "target": "nori",
+    "relationship_type": "TRAVELLED_WITH",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "An Unexpected Party",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_043",
+    "source": "nori",
+    "target": "rivendell",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "A Short Rest",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_044",
+    "source": "nori",
+    "target": "goblin_town",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "Over Hill and Under Hill",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_045",
+    "source": "nori",
+    "target": "mirkwood",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "Flies and Spiders",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_046",
+    "source": "nori",
+    "target": "lake_town",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "A Warm Welcome",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_047",
+    "source": "nori",
+    "target": "erebor",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "On the Doorstep",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_048",
+    "source": "nori",
+    "target": "thorin_oakenshield",
+    "relationship_type": "ALLY_OF",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "An Unexpected Party",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_049",
+    "source": "bilbo_baggins",
+    "target": "ori",
+    "relationship_type": "TRAVELLED_WITH",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "An Unexpected Party",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_050",
+    "source": "ori",
+    "target": "rivendell",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "A Short Rest",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_051",
+    "source": "ori",
+    "target": "goblin_town",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "Over Hill and Under Hill",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_052",
+    "source": "ori",
+    "target": "mirkwood",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "Flies and Spiders",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_053",
+    "source": "ori",
+    "target": "lake_town",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "A Warm Welcome",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_054",
+    "source": "ori",
+    "target": "erebor",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "On the Doorstep",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_055",
+    "source": "ori",
+    "target": "thorin_oakenshield",
+    "relationship_type": "ALLY_OF",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "An Unexpected Party",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_056",
+    "source": "bilbo_baggins",
+    "target": "oin",
+    "relationship_type": "TRAVELLED_WITH",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "An Unexpected Party",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_057",
+    "source": "oin",
+    "target": "rivendell",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "A Short Rest",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_058",
+    "source": "oin",
+    "target": "goblin_town",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "Over Hill and Under Hill",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_059",
+    "source": "oin",
+    "target": "mirkwood",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "Flies and Spiders",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_060",
+    "source": "oin",
+    "target": "lake_town",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "A Warm Welcome",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_061",
+    "source": "oin",
+    "target": "erebor",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "On the Doorstep",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_062",
+    "source": "oin",
+    "target": "thorin_oakenshield",
+    "relationship_type": "ALLY_OF",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "An Unexpected Party",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_063",
+    "source": "bilbo_baggins",
+    "target": "gloin",
+    "relationship_type": "TRAVELLED_WITH",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "An Unexpected Party",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_064",
+    "source": "gloin",
+    "target": "rivendell",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "A Short Rest",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_065",
+    "source": "gloin",
+    "target": "goblin_town",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "Over Hill and Under Hill",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_066",
+    "source": "gloin",
+    "target": "mirkwood",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "Flies and Spiders",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_067",
+    "source": "gloin",
+    "target": "lake_town",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "A Warm Welcome",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_068",
+    "source": "gloin",
+    "target": "erebor",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "On the Doorstep",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_069",
+    "source": "gloin",
+    "target": "thorin_oakenshield",
+    "relationship_type": "ALLY_OF",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "An Unexpected Party",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_070",
+    "source": "bilbo_baggins",
+    "target": "bifur",
+    "relationship_type": "TRAVELLED_WITH",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "An Unexpected Party",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_071",
+    "source": "bifur",
+    "target": "rivendell",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "A Short Rest",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_072",
+    "source": "bifur",
+    "target": "goblin_town",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "Over Hill and Under Hill",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_073",
+    "source": "bifur",
+    "target": "mirkwood",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "Flies and Spiders",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_074",
+    "source": "bifur",
+    "target": "lake_town",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "A Warm Welcome",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_075",
+    "source": "bifur",
+    "target": "erebor",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "On the Doorstep",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_076",
+    "source": "bifur",
+    "target": "thorin_oakenshield",
+    "relationship_type": "ALLY_OF",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "An Unexpected Party",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_077",
+    "source": "bilbo_baggins",
+    "target": "bofur",
+    "relationship_type": "TRAVELLED_WITH",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "An Unexpected Party",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_078",
+    "source": "bofur",
+    "target": "rivendell",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "A Short Rest",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_079",
+    "source": "bofur",
+    "target": "goblin_town",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "Over Hill and Under Hill",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_080",
+    "source": "bofur",
+    "target": "mirkwood",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "Flies and Spiders",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_081",
+    "source": "bofur",
+    "target": "lake_town",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "A Warm Welcome",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_082",
+    "source": "bofur",
+    "target": "erebor",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "On the Doorstep",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_083",
+    "source": "bofur",
+    "target": "thorin_oakenshield",
+    "relationship_type": "ALLY_OF",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "An Unexpected Party",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_084",
+    "source": "bilbo_baggins",
+    "target": "bombur",
+    "relationship_type": "TRAVELLED_WITH",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "An Unexpected Party",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_085",
+    "source": "bombur",
+    "target": "rivendell",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "A Short Rest",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_086",
+    "source": "bombur",
+    "target": "goblin_town",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "Over Hill and Under Hill",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_087",
+    "source": "bombur",
+    "target": "mirkwood",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "Flies and Spiders",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_088",
+    "source": "bombur",
+    "target": "lake_town",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "A Warm Welcome",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_089",
+    "source": "bombur",
+    "target": "erebor",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "On the Doorstep",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_090",
+    "source": "bombur",
+    "target": "thorin_oakenshield",
+    "relationship_type": "ALLY_OF",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "An Unexpected Party",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_091",
+    "source": "bilbo_baggins",
+    "target": "bag_end",
+    "relationship_type": "LIVES_IN",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "An Unexpected Party",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_092",
+    "source": "bilbo_baggins",
+    "target": "gandalf",
+    "relationship_type": "FRIEND_OF",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "The Last Stage",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_093",
+    "source": "bilbo_baggins",
+    "target": "gollum",
+    "relationship_type": "ENCOUNTERED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "Riddles in the Dark",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_094",
+    "source": "bilbo_baggins",
+    "target": "smaug",
+    "relationship_type": "ENCOUNTERED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "Inside Information",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_095",
+    "source": "bilbo_baggins",
+    "target": "beorn",
+    "relationship_type": "ENCOUNTERED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "Queer Lodgings",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_096",
+    "source": "bilbo_baggins",
+    "target": "bard",
+    "relationship_type": "ENCOUNTERED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "A Thief in the Night",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_097",
+    "source": "bilbo_baggins",
+    "target": "thranduil",
+    "relationship_type": "ENCOUNTERED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "A Thief in the Night",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_098",
+    "source": "bilbo_baggins",
+    "target": "rivendell",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "A Short Rest",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_099",
+    "source": "bilbo_baggins",
+    "target": "mirkwood",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "Flies and Spiders",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_100",
+    "source": "bilbo_baggins",
+    "target": "lake_town",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "A Warm Welcome",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_101",
+    "source": "bilbo_baggins",
+    "target": "erebor",
+    "relationship_type": "VISITED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "On the Doorstep",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_102",
+    "source": "bard",
+    "target": "smaug",
+    "relationship_type": "KILLED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "Fire and Water",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_103",
+    "source": "smaug",
+    "target": "erebor",
+    "relationship_type": "OCCUPIED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "Inside Information",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_104",
+    "source": "thorin_oakenshield",
+    "target": "smaug",
+    "relationship_type": "ENEMY_OF",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "An Unexpected Party",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_105",
+    "source": "dain_ironfoot",
+    "target": "thorin_oakenshield",
+    "relationship_type": "RELATIVE_OF",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "The Clouds Burst",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_106",
+    "source": "thranduil",
+    "target": "woodland_realm",
+    "relationship_type": "RULES",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "Barrels Out of Bond",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_107",
+    "source": "bard",
+    "target": "lake_town",
+    "relationship_type": "LIVES_IN",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "Fire and Water",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_108",
+    "source": "gandalf",
+    "target": "beorn",
+    "relationship_type": "ENCOUNTERED",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "Queer Lodgings",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_109",
+    "source": "gandalf",
+    "target": "thorin_oakenshield",
+    "relationship_type": "ALLY_OF",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "An Unexpected Party",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_110",
+    "source": "gloin",
+    "target": "gimli",
+    "relationship_type": "FATHER_OF",
+    "sources": [
+      "LOTR_FOTR"
+    ],
+    "chapter": "The Council of Elrond",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_111",
+    "source": "bilbo_baggins",
+    "target": "frodo_baggins",
+    "relationship_type": "RELATIVE_OF",
+    "sources": [
+      "LOTR_FOTR"
+    ],
+    "chapter": "A Long-expected Party",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_112",
+    "source": "frodo_baggins",
+    "target": "samwise_gamgee",
+    "relationship_type": "FRIEND_OF",
+    "sources": [
+      "LOTR_FOTR"
+    ],
+    "chapter": "A Conspiracy Unmasked",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_113",
+    "source": "frodo_baggins",
+    "target": "meriadoc_brandybuck",
+    "relationship_type": "FRIEND_OF",
+    "sources": [
+      "LOTR_FOTR"
+    ],
+    "chapter": "A Conspiracy Unmasked",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_114",
+    "source": "frodo_baggins",
+    "target": "peregrin_took",
+    "relationship_type": "FRIEND_OF",
+    "sources": [
+      "LOTR_FOTR"
+    ],
+    "chapter": "A Conspiracy Unmasked",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_115",
+    "source": "frodo_baggins",
+    "target": "bag_end",
+    "relationship_type": "LIVES_IN",
+    "sources": [
+      "LOTR_FOTR"
+    ],
+    "chapter": "A Long-expected Party",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_116",
+    "source": "elrond",
+    "target": "rivendell",
+    "relationship_type": "LIVES_IN",
+    "sources": [
+      "LOTR_FOTR"
+    ],
+    "chapter": "Many Meetings",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_117",
+    "source": "arwen",
+    "target": "elrond",
+    "relationship_type": "CHILD_OF",
+    "sources": [
+      "LOTR_FOTR"
+    ],
+    "chapter": "Many Meetings",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_118",
+    "source": "barliman_butterbur",
+    "target": "bree",
+    "relationship_type": "LIVES_IN",
+    "sources": [
+      "LOTR_FOTR"
+    ],
+    "chapter": "At the Sign of the Prancing Pony",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_119",
+    "source": "frodo_baggins",
+    "target": "barliman_butterbur",
+    "relationship_type": "ENCOUNTERED",
+    "sources": [
+      "LOTR_FOTR"
+    ],
+    "chapter": "At the Sign of the Prancing Pony",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_120",
+    "source": "frodo_baggins",
+    "target": "tom_bombadil",
+    "relationship_type": "ENCOUNTERED",
+    "sources": [
+      "LOTR_FOTR"
+    ],
+    "chapter": "In the House of Tom Bombadil",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_121",
+    "source": "frodo_baggins",
+    "target": "goldberry",
+    "relationship_type": "ENCOUNTERED",
+    "sources": [
+      "LOTR_FOTR"
+    ],
+    "chapter": "In the House of Tom Bombadil",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_122",
+    "source": "tom_bombadil",
+    "target": "goldberry",
+    "relationship_type": "SPOUSE_OF",
+    "sources": [
+      "LOTR_FOTR"
+    ],
+    "chapter": "In the House of Tom Bombadil",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_123",
+    "source": "glorfindel",
+    "target": "frodo_baggins",
+    "relationship_type": "HELPED",
+    "sources": [
+      "LOTR_FOTR"
+    ],
+    "chapter": "Flight to the Ford",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_124",
+    "source": "galadriel",
+    "target": "celeborn",
+    "relationship_type": "SPOUSE_OF",
+    "sources": [
+      "LOTR_FOTR"
+    ],
+    "chapter": "The Mirror of Galadriel",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_125",
+    "source": "galadriel",
+    "target": "lothlorien",
+    "relationship_type": "RULES",
+    "sources": [
+      "LOTR_FOTR"
+    ],
+    "chapter": "The Mirror of Galadriel",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_126",
+    "source": "celeborn",
+    "target": "lothlorien",
+    "relationship_type": "RULES",
+    "sources": [
+      "LOTR_FOTR"
+    ],
+    "chapter": "The Mirror of Galadriel",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_127",
+    "source": "gandalf",
+    "target": "saruman",
+    "relationship_type": "ENCOUNTERED",
+    "sources": [
+      "LOTR_FOTR"
+    ],
+    "chapter": "The Council of Elrond",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_128",
+    "source": "radagast",
+    "target": "gandalf",
+    "relationship_type": "ENCOUNTERED",
+    "sources": [
+      "LOTR_FOTR"
+    ],
+    "chapter": "The Council of Elrond",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_129",
+    "source": "saruman",
+    "target": "isengard",
+    "relationship_type": "RULES",
+    "sources": [
+      "LOTR_TTT"
+    ],
+    "chapter": "The Voice of Saruman",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_130",
+    "source": "theoden",
+    "target": "rohan",
+    "relationship_type": "RULES",
+    "sources": [
+      "LOTR_TTT"
+    ],
+    "chapter": "The King of the Golden Hall",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_131",
+    "source": "theoden",
+    "target": "edoras",
+    "relationship_type": "LIVES_IN",
+    "sources": [
+      "LOTR_TTT"
+    ],
+    "chapter": "The King of the Golden Hall",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_132",
+    "source": "eomer",
+    "target": "eowyn",
+    "relationship_type": "SIBLING_OF",
+    "sources": [
+      "LOTR_TTT"
+    ],
+    "chapter": "The King of the Golden Hall",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_133",
+    "source": "grima",
+    "target": "theoden",
+    "relationship_type": "ADVISED",
+    "sources": [
+      "LOTR_TTT"
+    ],
+    "chapter": "The King of the Golden Hall",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_134",
+    "source": "grima",
+    "target": "saruman",
+    "relationship_type": "SERVED",
+    "sources": [
+      "LOTR_TTT"
+    ],
+    "chapter": "The King of the Golden Hall",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_135",
+    "source": "treebeard",
+    "target": "fangorn_forest",
+    "relationship_type": "LIVES_IN",
+    "sources": [
+      "LOTR_TTT"
+    ],
+    "chapter": "Treebeard",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_136",
+    "source": "meriadoc_brandybuck",
+    "target": "treebeard",
+    "relationship_type": "ENCOUNTERED",
+    "sources": [
+      "LOTR_TTT"
+    ],
+    "chapter": "Treebeard",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_137",
+    "source": "peregrin_took",
+    "target": "treebeard",
+    "relationship_type": "ENCOUNTERED",
+    "sources": [
+      "LOTR_TTT"
+    ],
+    "chapter": "Treebeard",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_138",
+    "source": "gollum",
+    "target": "frodo_baggins",
+    "relationship_type": "GUIDED",
+    "sources": [
+      "LOTR_TTT"
+    ],
+    "chapter": "The Taming of Smeagol",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_139",
+    "source": "gollum",
+    "target": "samwise_gamgee",
+    "relationship_type": "GUIDED",
+    "sources": [
+      "LOTR_TTT"
+    ],
+    "chapter": "The Taming of Smeagol",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_140",
+    "source": "shelob",
+    "target": "frodo_baggins",
+    "relationship_type": "ATTACKED",
+    "sources": [
+      "LOTR_TTT"
+    ],
+    "chapter": "Shelob's Lair",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_141",
+    "source": "samwise_gamgee",
+    "target": "shelob",
+    "relationship_type": "FOUGHT",
+    "sources": [
+      "LOTR_TTT"
+    ],
+    "chapter": "The Choices of Master Samwise",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_142",
+    "source": "boromir",
+    "target": "faramir",
+    "relationship_type": "BROTHER_OF",
+    "sources": [
+      "LOTR_TTT"
+    ],
+    "chapter": "The Window on the West",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_143",
+    "source": "denethor",
+    "target": "boromir",
+    "relationship_type": "FATHER_OF",
+    "sources": [
+      "LOTR_ROTK"
+    ],
+    "chapter": "Minas Tirith",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_144",
+    "source": "denethor",
+    "target": "faramir",
+    "relationship_type": "FATHER_OF",
+    "sources": [
+      "LOTR_ROTK"
+    ],
+    "chapter": "Minas Tirith",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_145",
+    "source": "denethor",
+    "target": "gondor",
+    "relationship_type": "RULES",
+    "sources": [
+      "LOTR_ROTK"
+    ],
+    "chapter": "Minas Tirith",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_146",
+    "source": "faramir",
+    "target": "osgiliath",
+    "relationship_type": "DEFENDED",
+    "sources": [
+      "LOTR_ROTK"
+    ],
+    "chapter": "The Siege of Gondor",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_147",
+    "source": "eowyn",
+    "target": "witch_king",
+    "relationship_type": "KILLED",
+    "sources": [
+      "LOTR_ROTK"
+    ],
+    "chapter": "The Battle of the Pelennor Fields",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_148",
+    "source": "meriadoc_brandybuck",
+    "target": "witch_king",
+    "relationship_type": "FOUGHT",
+    "sources": [
+      "LOTR_ROTK"
+    ],
+    "chapter": "The Battle of the Pelennor Fields",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_149",
+    "source": "gothmog",
+    "target": "minas_tirith",
+    "relationship_type": "ATTACKED",
+    "sources": [
+      "LOTR_ROTK"
+    ],
+    "chapter": "The Battle of the Pelennor Fields",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_150",
+    "source": "aragorn",
+    "target": "gondor",
+    "relationship_type": "RULES",
+    "sources": [
+      "LOTR_ROTK"
+    ],
+    "chapter": "The Steward and the King",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_151",
+    "source": "aragorn",
+    "target": "arwen",
+    "relationship_type": "SPOUSE_OF",
+    "sources": [
+      "LOTR_ROTK"
+    ],
+    "chapter": "The Steward and the King",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_152",
+    "source": "faramir",
+    "target": "eowyn",
+    "relationship_type": "SPOUSE_OF",
+    "sources": [
+      "LOTR_ROTK"
+    ],
+    "chapter": "The Steward and the King",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_153",
+    "source": "sauron",
+    "target": "mordor",
+    "relationship_type": "RULES",
+    "sources": [
+      "LOTR_FOTR"
+    ],
+    "chapter": "The Shadow of the Past",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_154",
+    "source": "frodo_baggins",
+    "target": "mount_doom",
+    "relationship_type": "VISITED",
+    "sources": [
+      "LOTR_ROTK"
+    ],
+    "chapter": "Mount Doom",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_155",
+    "source": "samwise_gamgee",
+    "target": "mount_doom",
+    "relationship_type": "VISITED",
+    "sources": [
+      "LOTR_ROTK"
+    ],
+    "chapter": "Mount Doom",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_156",
+    "source": "gollum",
+    "target": "mount_doom",
+    "relationship_type": "VISITED",
+    "sources": [
+      "LOTR_ROTK"
+    ],
+    "chapter": "Mount Doom",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_157",
+    "source": "bag_end",
+    "target": "hobbiton",
+    "relationship_type": "LOCATED_IN",
+    "sources": [
+      "LOTR_FOTR"
+    ],
+    "chapter": "A Long-expected Party",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_158",
+    "source": "hobbiton",
+    "target": "the_shire",
+    "relationship_type": "LOCATED_IN",
+    "sources": [
+      "LOTR_FOTR"
+    ],
+    "chapter": "A Long-expected Party",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_159",
+    "source": "goblin_town",
+    "target": "misty_mountains",
+    "relationship_type": "LOCATED_IN",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "Over Hill and Under Hill",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_160",
+    "source": "woodland_realm",
+    "target": "mirkwood",
+    "relationship_type": "LOCATED_IN",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "Barrels Out of Bond",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_161",
+    "source": "moria",
+    "target": "misty_mountains",
+    "relationship_type": "LOCATED_IN",
+    "sources": [
+      "LOTR_FOTR"
+    ],
+    "chapter": "A Journey in the Dark",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_162",
+    "source": "edoras",
+    "target": "rohan",
+    "relationship_type": "LOCATED_IN",
+    "sources": [
+      "LOTR_TTT"
+    ],
+    "chapter": "The King of the Golden Hall",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_163",
+    "source": "helms_deep",
+    "target": "rohan",
+    "relationship_type": "LOCATED_IN",
+    "sources": [
+      "LOTR_TTT"
+    ],
+    "chapter": "Helm's Deep",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_164",
+    "source": "minas_tirith",
+    "target": "gondor",
+    "relationship_type": "LOCATED_IN",
+    "sources": [
+      "LOTR_ROTK"
+    ],
+    "chapter": "Minas Tirith",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_165",
+    "source": "osgiliath",
+    "target": "gondor",
+    "relationship_type": "LOCATED_IN",
+    "sources": [
+      "LOTR_ROTK"
+    ],
+    "chapter": "Minas Tirith",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_166",
+    "source": "mount_doom",
+    "target": "mordor",
+    "relationship_type": "LOCATED_IN",
+    "sources": [
+      "LOTR_ROTK"
+    ],
+    "chapter": "Mount Doom",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_167",
+    "source": "barad_dur",
+    "target": "mordor",
+    "relationship_type": "LOCATED_IN",
+    "sources": [
+      "LOTR_ROTK"
+    ],
+    "chapter": "Mount Doom",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_168",
+    "source": "bard",
+    "target": "dale",
+    "relationship_type": "RULES",
+    "sources": [
+      "TH"
+    ],
+    "chapter": "The Last Stage",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_169",
+    "source": "aragorn",
+    "target": "helms_deep",
+    "relationship_type": "DEFENDED",
+    "sources": [
+      "LOTR_TTT"
+    ],
+    "chapter": "Helm's Deep",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_170",
+    "source": "legolas",
+    "target": "helms_deep",
+    "relationship_type": "DEFENDED",
+    "sources": [
+      "LOTR_TTT"
+    ],
+    "chapter": "Helm's Deep",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_171",
+    "source": "gimli",
+    "target": "helms_deep",
+    "relationship_type": "DEFENDED",
+    "sources": [
+      "LOTR_TTT"
+    ],
+    "chapter": "Helm's Deep",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_172",
+    "source": "frodo_baggins",
+    "target": "lothlorien",
+    "relationship_type": "VISITED",
+    "sources": [
+      "LOTR_FOTR"
+    ],
+    "chapter": "Lothlórien",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_173",
+    "source": "samwise_gamgee",
+    "target": "lothlorien",
+    "relationship_type": "VISITED",
+    "sources": [
+      "LOTR_FOTR"
+    ],
+    "chapter": "Lothlórien",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_174",
+    "source": "meriadoc_brandybuck",
+    "target": "lothlorien",
+    "relationship_type": "VISITED",
+    "sources": [
+      "LOTR_FOTR"
+    ],
+    "chapter": "Lothlórien",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_175",
+    "source": "peregrin_took",
+    "target": "lothlorien",
+    "relationship_type": "VISITED",
+    "sources": [
+      "LOTR_FOTR"
+    ],
+    "chapter": "Lothlórien",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_176",
+    "source": "aragorn",
+    "target": "lothlorien",
+    "relationship_type": "VISITED",
+    "sources": [
+      "LOTR_FOTR"
+    ],
+    "chapter": "Lothlórien",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_177",
+    "source": "legolas",
+    "target": "lothlorien",
+    "relationship_type": "VISITED",
+    "sources": [
+      "LOTR_FOTR"
+    ],
+    "chapter": "Lothlórien",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_178",
+    "source": "gimli",
+    "target": "lothlorien",
+    "relationship_type": "VISITED",
+    "sources": [
+      "LOTR_FOTR"
+    ],
+    "chapter": "Lothlórien",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_179",
+    "source": "boromir",
+    "target": "lothlorien",
+    "relationship_type": "VISITED",
+    "sources": [
+      "LOTR_FOTR"
+    ],
+    "chapter": "Lothlórien",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_180",
+    "source": "frodo_baggins",
+    "target": "galadriel",
+    "relationship_type": "ENCOUNTERED",
+    "sources": [
+      "LOTR_FOTR"
+    ],
+    "chapter": "The Mirror of Galadriel",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_181",
+    "source": "gimli",
+    "target": "galadriel",
+    "relationship_type": "ENCOUNTERED",
+    "sources": [
+      "LOTR_FOTR"
+    ],
+    "chapter": "The Mirror of Galadriel",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_182",
+    "source": "aragorn",
+    "target": "celeborn",
+    "relationship_type": "ENCOUNTERED",
+    "sources": [
+      "LOTR_FOTR"
+    ],
+    "chapter": "The Mirror of Galadriel",
+    "verification_status": "pending_literary_review"
+  },
+  {
+    "id": "rel_183",
+    "source": "legolas",
+    "target": "celeborn",
+    "relationship_type": "ENCOUNTERED",
+    "sources": [
+      "LOTR_FOTR"
+    ],
+    "chapter": "The Mirror of Galadriel",
+    "verification_status": "pending_literary_review"
+  }
+]
